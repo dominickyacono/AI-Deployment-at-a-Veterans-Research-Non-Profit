@@ -10,6 +10,10 @@ NAVI is an early-stage AI assistant designed to help U.S. Department of Veterans
 
 We built an interactive prototype that shows how NAVI could use a few details about a research question to tailor its guidance. The prototype demonstrates guided intake, follow-up questions, source details users can check, and a way to flag answers for review. A walkthrough video illustrates the experience using a scripted conversation.
 
+![NAVI in action showing guided intake, follow-up questions, source details, and answer flagging](./Deliverable%202/NAVI%20UX%20Walkthrough%20Preview.gif)
+
 ### 2. NAVI AI Governance & Risk Handbook
 
 We wrote a deployment handbook structured around the NIST AI Risk Management Framework. It proposes operating procedures for vetting and updating reference materials, evaluating answer quality, assigning human oversight, and responding to flagged answers and incidents.
+
+[Browse the Deliverable 2 folder](https://github.com/dominickyacono/AI-Deployment-at-a-Veterans-Research-Non-Profit/tree/main/Deliverable%202) for the walkthrough video and illustrated Word document.
