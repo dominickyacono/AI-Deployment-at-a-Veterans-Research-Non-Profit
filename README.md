@@ -2,7 +2,7 @@
 
 ## Project overview
 
-![NAVI assistant logo](./NAVI%20Compass%20Logo.svg)
+<img src="./NAVI%20Compass%20Logo.svg" alt="NAVI assistant logo" width="200" />
 NAVI is an early-stage AI assistant designed to help U.S. Department of Veterans Affairs (VA) research teams and their partners find guidance on clinical trials and research administration. Our team at Carnegie Mellon University’s Public Interest Technology Lab developed a deployment strategy for NAVI with a veterans research nonprofit. We used interviews and workflow research to understand where staff struggled to find current guidance, account for differences across research sites, and determine what to do next. That work informed a redesigned chat experience and a governance plan for a future rollout.
 
 ## Major deliverables
